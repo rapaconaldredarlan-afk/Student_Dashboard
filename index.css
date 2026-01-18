@@ -1,0 +1,153 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #74ebd5, #9face6);
+    margin: 0;
+    padding: 20px;
+    background-image: url("images/mountain.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+h1 {
+    color: #333;
+}
+
+#menu {
+    margin: 20px 0;
+}
+
+.main-btn {
+    padding: 15px 30px;
+    margin: 10px;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+}
+
+#time {
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+    width: 10%;
+    max-width: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 15px;
+    overflow-x: auto;
+}
+
+.schedule-btn {
+    background-color: #476bff;
+}
+
+.todo-btn {
+    background-color: #ff157a;
+}
+
+#content {
+    margin-top: 30px;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 15px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#schedule {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    transition: background-color 0.3s;
+}
+
+#schedule table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+#schedule th,
+#schedule td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+.day-btn {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+}
+
+.monday {
+    background-color: #476bff;
+}
+
+.tuesday {
+    background-color: #ff157a;
+}
+
+.wednesday {
+    background-color: orange;
+}
+
+.thursday {
+    background-color: gold;
+}
+
+.friday {
+    background-color: teal;
+}
+
+select,
+input[type="text"] {
+    padding: 8px;
+    margin: 5px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+table#todoTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table#todoTable th,
+table#todoTable td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+table#todoTable th {
+    background-color: #f2f2f2;
+}
+
+table#todoTable td button {
+    margin-left: 5px;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: red;
+    color: white;
+    cursor: pointer;
+}
+
+table#todoTable td input[type="checkbox"] {
+    float: right;
+    transform: scale(1.2);
+    cursor: pointer;
+}
